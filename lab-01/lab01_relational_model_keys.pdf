@@ -1,7 +1,0 @@
-#LabWork1 - Relational model & Keys
-
-Part 1:Key identifation Exercises
-Task 1.1: Superkey and Candidate Key Analysis
-Relation A:Employee
-Employee(EmpID, SSN, Email, Phone, Name, Department, Salary)
-1.Six different superkeys
